@@ -28,5 +28,5 @@ Open csc578_semester_project.ipynb in Jupyter or VS Code / Cursor and run top to
 
 ## Notes
 * Tested on MacBook Pro M3 Max (MPS).
-* Large models (Qwen2.5, Stable Diffusion) are downloaded on first run.
+* Large models (Qwen2.5, Stable Diffusion) are downloaded separately before first run.
 * Hugging Face token recommended for faster downloads.
