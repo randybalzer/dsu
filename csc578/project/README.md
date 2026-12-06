@@ -17,7 +17,9 @@ Large models are not included in the repo. They are downloaded on first use.
 python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='Qwen/Qwen2.5-3B-Instruct', local_dir='./qwen2.5-3b')"
 ```
 ### Stable Diffusion XL (tool-card images)
+```bash
 python -c "from huggingface_hub import snapshot_download; snapshot_download(repo_id='stabilityai/stable-diffusion-xl-base-1.0', local_dir='./sdxl-base')"
+```
 
 #### Note: A Hugging Face token (huggingface-cli login or HF_TOKEN) is recommended for faster downloads.
 
