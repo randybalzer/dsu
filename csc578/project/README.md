@@ -10,7 +10,7 @@ source csc578-env/bin/activate   # or `csc578-env\Scripts\activate` on Windows
 pip install -r requirements.txt
 ```
 ## Models
-Large models are not included in the repo. They are downloaded on first use.
+Large models are not included in the repo. Download them separately before running the notebook.
 
 ### Qwen2.5 (text generation)
 ```bash
