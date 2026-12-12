@@ -37,4 +37,3 @@ jupyter notebook final_project_notebook.ipynb
 - `final_project_notebook.ipynb` — main analysis notebook
 - `requirements.txt` — Python dependencies
 - `setup.sh` — environment setup script
-- `Final_Written_Report_Draft.pdf` — current report draft
